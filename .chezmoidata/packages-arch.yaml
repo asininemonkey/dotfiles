@@ -8,6 +8,7 @@ packages:
       core:
         - ldns
         - man-db
+        - nfs-utils
         - openssh
       extra:
         - age
