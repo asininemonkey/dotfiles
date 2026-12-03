@@ -22,9 +22,8 @@ data:
   bootstrap.bash: |
     #!/usr/bin/env sh
     set -ex
-    apk add --force-refresh --no-cache stress-ng tini
-    # tini -s -- stress-ng --cpu 0
-    # tini -s -- stress-ng --vm 1 --vm-bytes 128M --vm-keep
+    apk add --force-refresh --no-cache curl postgresql18-client stress-ng tini
+    curl --location --output /global-bundle.pem --silent https://truststore.pki.rds.amazonaws.com/global/global-bundle.pem
     tini -s -- sleep infinity
 # ---
 # apiVersion: v1
