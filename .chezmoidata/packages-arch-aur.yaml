@@ -17,6 +17,7 @@ packages:
         - vm-curator-bin
       gui:
         - 1password
+        - ladybird-bin
         - localsend-bin
         - phinger-cursors
         - polymath

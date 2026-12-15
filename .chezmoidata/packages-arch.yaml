@@ -21,6 +21,7 @@ packages:
         - dive
         - docker
         - docker-buildx
+        - docker-compose
         - doxygen
         - eza
         - fastfetch
@@ -38,6 +39,7 @@ packages:
         - llmfit
         - lynis
         - mesa-utils
+        - mkcert
         - nvme-cli
         - nvtop
         - oha
