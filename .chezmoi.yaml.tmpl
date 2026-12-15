@@ -44,7 +44,8 @@ data:
       api:
         key: sk-unsloth-62ce7b86d4e11aedc6def11ac925f767
         path: /v1
-      model: prism-ml/Ternary-Bonsai-2-27B-gguf:Q2_0
+      # model: unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS
+      model: unsloth/Qwen4-35B-A3B-GGUF:UD-Q6_K_XL
       name: llama.cpp
     server:
       hostname: {{ if contains "WSL2" .chezmoi.kernel.osrelease -}}jose-desktop-windows{{- else -}}127.0.0.1{{- end }}
