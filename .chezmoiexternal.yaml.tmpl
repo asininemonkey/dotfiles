@@ -1,71 +1,63 @@
 ---
-.local/bin:
-  checksum:
-    sha256: "a666f278ba26bc5b4a6aad8a5a5e4904a3762d3aab2e824db358abb30cb3632e"
-  refreshPeriod: 168h
-  stripComponents: 1
-  type: archive
-  url: https://github.com/localstack/localstack-cli/releases/download/v2026.6.0/localstack-cli-2026.6.0-{{ .chezmoi.os }}-{{ .chezmoi.arch }}.tar.gz
-
 .local/bin/cilium:
   checksum:
-    sha256: "67e59489b7ad17dea8eb8cc930435105dff3a4575643ad62567fb2c5ae80d246"
+    sha256: "b987ad0d195310d3fc96553aa7bcd41d1e97b64713ecdfee3eb48dd27e1ec7d7"
   executable: true
   path: cilium
   refreshPeriod: 168h
   type: archive-file
-  url: https://github.com/cilium/cilium-cli/releases/download/v0.19.5/cilium-{{ .chezmoi.os }}-{{ .chezmoi.arch }}.tar.gz
+  url: https://github.com/cilium/cilium-cli/releases/download/v0.20.3/cilium-{{ .chezmoi.os }}-{{ .chezmoi.arch }}.tar.gz
 
 .local/bin/hubble:
   checksum:
-    sha256: "c7c37a5f27ed2ae2d5495c6ddbecc61cebbb841508e77af3c131e96f005ed247"
+    sha256: "58859137eee2064053d4d24adb73b16093f09c605ce9460f065b734bfe79aca2"
   executable: true
   path: hubble
   refreshPeriod: 168h
   type: archive-file
-  url: https://github.com/cilium/hubble/releases/download/v1.19.4/hubble-{{ .chezmoi.os }}-{{ .chezmoi.arch }}.tar.gz
+  url: https://github.com/cilium/hubble/releases/download/v1.20.6/hubble-{{ .chezmoi.os }}-{{ .chezmoi.arch }}.tar.gz
 
 .local/bin/oh-my-posh:
   checksum:
-    sha256: "d89c847c0418c946d37eb6c3eb1bfbd2b8f5b0e715c4719915f421f237213898"
+    sha256: "a6676a888f5708b22b80b85eababe671ab069072a91fae6e237fdfc1479675f8"
   executable: true
   refreshPeriod: 168h
   type: file
-  url: https://github.com/jandedobbeleer/oh-my-posh/releases/download/v29.21.0/posh-{{ .chezmoi.os }}-{{ .chezmoi.arch }}
+  url: https://github.com/jandedobbeleer/oh-my-posh/releases/download/v33.6.1/posh-{{ .chezmoi.os }}-{{ .chezmoi.arch }}
 
 .local/bin/omnictl:
   checksum:
-    sha256: "d37010a1ce14bce0f7c9e7d14cbc19023dc3db03050e480730cb2b17c51c029e"
+    sha256: "9341f9ff3f9b473d49894990d2495834ec9179313eec0934307f553bb3f3570e"
   executable: true
   refreshPeriod: 168h
   type: file
-  url: https://github.com/siderolabs/omni/releases/download/v1.13.3/omnictl-{{ .chezmoi.os }}-{{ .chezmoi.arch }}
+  url: https://github.com/siderolabs/omni/releases/download/v1.15.1/omnictl-{{ .chezmoi.os }}-{{ .chezmoi.arch }}
 
 .local/bin/port:
   checksum:
-    sha256: "9d6a011ea3330b4b1540858a7219b117671098197aa9c72a5b64771f5c1ed5cf"
+    sha256: "b032b8f57fd6c7c4d71371cab41efe3f62216d8e6f3f5be8155695915297fa58"
   executable: true
   path: port
   refreshPeriod: 168h
   type: archive-file
-  url: https://github.com/port-experimental/port-cli/releases/download/v0.3.9/port-cli_0.3.9_{{ .chezmoi.os }}_{{ .chezmoi.arch }}.tar.gz
+  url: https://github.com/port-labs/port-cli/releases/download/v0.7.0/port-cli_0.7.0_{{ .chezmoi.os }}_{{ .chezmoi.arch }}.tar.gz
 
 .local/bin/talosctl:
   checksum:
-    sha256: "cb12209727c0c4d57d74c0595f34d441ba491421e1d3c8a5142ed91028a20232"
+    sha256: "609de34d0484df86edd70c75b6718e5de7260f11ca7b55cd68bc629d8fccd8da"
   executable: true
   refreshPeriod: 168h
   type: file
-  url: https://github.com/siderolabs/talos/releases/download/v1.13.5/talosctl-{{ .chezmoi.os }}-{{ .chezmoi.arch }}
+  url: https://github.com/siderolabs/talos/releases/download/v1.15.0/talosctl-{{ .chezmoi.os }}-{{ .chezmoi.arch }}
 
 .local/bin/tetra:
   checksum:
-    sha256: "a765f8f4980accc02b9b69d41c8547a011c3674ffeb1c84321e46f0c712858d9"
+    sha256: "56f9835717881e37bcdc4c2d26f3095cbd5485e1b5a73aeb185882f813fe9204"
   executable: true
   path: tetra
   refreshPeriod: 168h
   type: archive-file
-  url: https://github.com/cilium/tetragon/releases/download/v1.7.0/tetra-{{ .chezmoi.os }}-{{ .chezmoi.arch }}.tar.gz
+  url: https://github.com/cilium/tetragon/releases/download/v1.8.0/tetra-{{ .chezmoi.os }}-{{ .chezmoi.arch }}.tar.gz
 
 .local/share/zinit/zinit.git:
   refreshPeriod: 168h
