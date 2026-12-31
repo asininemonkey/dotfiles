@@ -3,7 +3,7 @@ packages:
   arch:
     amd:
       extra:
-        - ollama-rocm
+        - vulkan-radeon
     common:
       core:
         - ldns
@@ -102,7 +102,6 @@ packages:
         - xwayland-satellite
     nvidia:
       extra:
-        - ollama-cuda
     wsl:
       extra:
         - vulkan-dzn
