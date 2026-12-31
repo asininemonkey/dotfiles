@@ -8,8 +8,16 @@ Host firewalla
 	HostName 192.168.144.1
 	User pi
 
+Host nas
+	HostName 192.168.144.195
+	User truenas_admin
+
 Host pi
 	HostName 192.168.144.5
+
+Host proxmox
+	HostName 192.168.144.190
+	User root
 
 HostKeyAlgorithms sk-ssh-ed25519-cert-v01@openssh.com,sk-ssh-ed25519@openssh.com,ssh-ed25519-cert-v01@openssh.com,ssh-ed25519
 MACs hmac-sha2-512-etm@openssh.com,hmac-sha2-512
