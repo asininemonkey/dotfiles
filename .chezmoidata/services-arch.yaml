@@ -3,7 +3,6 @@ services:
   arch:
     amd:
       system:
-        - ollama
       user:
     common:
       system:
@@ -17,7 +16,6 @@ services:
       user:
     nvidia:
       system:
-        - ollama
       user:
     vmware:
       system:
